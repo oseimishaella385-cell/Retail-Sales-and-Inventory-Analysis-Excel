@@ -61,6 +61,8 @@ The separation of order-level and product-level data allowed sales performance t
 
 Inventory analysis was restricted to France and Germany, reflecting the geographical coverage of the stock dataset.
 
+[View Original CSV Datasets](Raw_Data/)
+
 ## Data Cleaning and Validation
 
 The seven CSV datasets were imported into Excel using Power Query and individually reviewed to assess data quality, consistency and suitability for analysis.
