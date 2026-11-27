@@ -1,6 +1,6 @@
 
 
-# Retail Sales and Inventory Analysis | Advanced Excel
+# Retail Sales and Inventory Analysis 
 
 ## Project Overview
 
