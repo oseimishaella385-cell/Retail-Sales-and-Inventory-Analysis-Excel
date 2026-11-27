@@ -94,6 +94,13 @@ The seven CSV datasets were imported into Excel using Power Query and individual
 
 These checks helped establish a reliable foundation for relational data modelling, DAX calculations and dashboard development.
 
+### Power Query Data Profiling
+
+![Power Query Data Validation](Dashboard_Screenshots/Power_Query_Data_Validation.png)
+
+Column profiling was performed across the entire sales dataset. All 905 sales identifiers were unique, with no errors or missing values across the displayed fields.
+
+
 ## Relational Data Modelling
 
 Following data preparation in Power Query, the seven datasets were loaded into Power Pivot and connected through six one-to-many relationships.
