@@ -61,7 +61,17 @@ The separation of order-level and product-level data allowed sales performance t
 
 Inventory analysis was restricted to France and Germany, reflecting the geographical coverage of the stock dataset.
 
-[View Original CSV Datasets](Raw_Data/)
+### Data Source
+
+- **Dataset:** Multitable Ecommerce European Fashion
+- **Author:** Joyce Mara
+- **Platform:** Kaggle
+- **Source:** [Original Dataset](https://www.kaggle.com/datasets/joycemara/european-fashion-store-multitable-dataset)
+
+The original dataset was used as the basis for data cleaning, relational modelling, commercial analysis and interactive dashboard development in Excel.
+
+[View Original CSV Files](Raw_Data/)
+
 
 ## Data Cleaning and Validation
 
