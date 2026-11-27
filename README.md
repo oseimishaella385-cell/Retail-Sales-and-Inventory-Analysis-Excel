@@ -315,3 +315,198 @@ Both sales channels contribute substantially to overall revenue. Before allocati
 Compare revenue and gross profit over equivalent reporting periods before concluding changes in monthly performance. Daily average revenue could provide a more meaningful comparison when reporting months are incomplete.
 
 
+## Dashboard 2: Customer & Product Performance
+
+### Business Questions
+
+- Which countries generate the most revenue?
+- Which customer age groups contribute the most revenue?
+- Which countries have the highest average order value?
+- What proportion of customers make repeat purchases compared with one-time purchases?
+- Which product categories have the highest sales volume?
+- How does sales performance differ between discounted and non-discounted orders?
+
+### Dashboard Overview
+
+![Customer and Product Performance Dashboard](Dashboard_Screenshots/Customer_and_Product.png)
+
+<details>
+<summary>View detailed dashboard screenshots</summary>
+
+### Customer Performance
+
+![Customer Performance](Dashboard_Screenshots/Customer_Closeup_1.png)
+
+### Product and Purchasing Behaviour
+
+![Product and Purchasing Behaviour](Dashboard_Screenshots/Customer_Closeup_2.png)
+
+</details>
+
+The dashboard includes Country, Channel and Age Group slicers, allowing customer purchasing behaviour to be analysed across different market segments.
+
+### Key Performance Indicators
+
+| KPI | Result |
+|---|---:|
+| Total Purchasing Customers | 580 |
+| Repeat Customers | 239 |
+| One-time Customers | 341 |
+| Repeat Purchase Rate | 41.21% |
+| Average Customer Spend | €559.03 |
+| Average Order Value | €358.27 |
+
+### Key Findings
+
+- Germany generated the highest revenue at €74,590.69, followed by France at €72,300.66.
+- Portugal generated the lowest total revenue but recorded the highest average order value at €374.14.
+- Customers aged 26–35 contributed the most revenue, closely followed by those aged 36–45.
+- Of the 580 purchasing customers, 239 placed more than one order during the reporting period.
+- Dresses recorded the highest sales volume at 1,451 units, while shoes generated the highest revenue. This highlights the difference between sales volume and monetary performance.
+
+### Discount Performance Analysis
+
+| Metric | Non-discounted | Discounted |
+|---|---:|---:|
+| Revenue | €300,663.83 | €23,572.83 |
+| Average Order Value | €368.46 | €264.86 |
+| Total Orders | 816 | 89 |
+
+Non-discounted orders accounted for 90.17% of total orders and generated a higher average order value than discounted orders.
+
+However, these findings alone do not establish whether discounts were ineffective. Product selection, customer demographics, profit margins and promotional costs should also be considered when evaluating discount performance.
+
+### Business Recommendations
+
+**Customer retention**
+
+Of the 580 purchasing customers, 341 bought only once during the reporting period. Test a follow-up offer with a group of these customers and compare their repeat purchase rate and profitability with a group that receives no offer.
+
+**Market expansion**
+
+Portugal recorded the highest average order value despite generating the lowest total revenue. Investigate customer acquisition costs, purchasing frequency and the size of the existing customer base before increasing marketing expenditure in this market.
+
+**Discount effectiveness**
+
+Discounted orders had a lower average order value than non-discounted orders. Examine which products were discounted and compare their gross profit margins before deciding whether existing promotional strategies should be continued or adjusted.
+
+**Product performance**
+
+Dresses achieved the highest sales volume, while shoes generated the most revenue. Review product pricing, margins and purchasing patterns across both categories to understand which products offer the strongest commercial returns.
+
+## Dashboard 3: Inventory Management
+
+### Business Questions
+
+- Which product categories hold the most stock?
+- Which product categories have the highest inventory value?
+- How is inventory distributed between France and Germany?
+- Which product categories contain the most low-stock products?
+
+### Dashboard Overview
+
+![Inventory Management Dashboard](Dashboard_Screenshots/Inventory_Management.png)
+
+<details>
+<summary>View detailed dashboard screenshots</summary>
+
+### Stock Quantity and Inventory Value
+
+![Stock Quantity and Inventory Value](Dashboard_Screenshots/Inventory_Closeup_1.png)
+
+### Geographical Distribution and Low Stock
+
+![Geographical Distribution and Low Stock](Dashboard_Screenshots/Inventory_Closeup_2.png)
+
+</details>
+
+The dashboard includes Country and Product Category slicers, allowing inventory levels, stock value and potential stock risks to be assessed across different product categories and locations.
+
+### Key Performance Indicators
+
+| KPI | Result |
+|---|---:|
+| Total Stock Units | 24,636 |
+| Total Inventory Value | €676,801.80 |
+| Products in Stock | 500 |
+| Average Stock per Product | 49.27 |
+| Low Stock Products | 50 |
+| Out-of-Stock Products | 0 |
+
+### Key Findings
+
+- France accounted for 97.97% of recorded inventory, holding 24,136 units compared with Germany's 500 units.
+- Dresses held the highest stock quantity at 5,487 units and the highest inventory value at approximately €148,196.
+- Pants held the lowest stock quantity at 3,920 units and the lowest inventory value at approximately €107,529.
+- Of the 500 recorded products, 50 (10%) had a combined stock quantity of between 1 and 10 units across France and Germany.
+- T-shirts contained the highest number of low-stock products (14), followed by dresses (12) and sleepwear (10).
+- No recorded products were completely out of stock across both countries combined. However, this does not rule out stock shortages within individual markets.
+
+### Inventory Distribution
+
+| Country | Stock Units | Share of Inventory |
+|---|---:|---:|
+| France | 24,136 | 97.97% |
+| Germany | 500 | 2.03% |
+| Total | 24,636 | 100% |
+
+### Business Recommendations
+
+**Geographical inventory distribution**
+
+Germany generated the highest sales revenue but held only 2.03% of recorded inventory. The business should first verify the accuracy and completeness of Germany's stock records. If confirmed, local sales demand and stock availability should be compared before considering additional stock allocation.
+
+**Low-stock monitoring**
+
+T-shirts accounted for 14 of the 50 low-stock products. Review the sales frequency, current demand, and supplier lead times for these products to determine whether replenishment should be prioritised.
+
+**Inventory investment**
+
+Dresses represented the highest inventory value and achieved the highest sales volume. Monitor stock turnover and purchasing patterns to ensure that continued investment in this category is supported by customer demand.
+
+**Replenishment planning**
+
+Introduce product-specific replenishment thresholds based on historical demand, supplier lead times and stock availability rather than applying a fixed threshold of 10 units to every product.
+
+### Inventory Analysis Scope
+
+Inventory records were available for France and Germany only. The 1–10 unit low-stock threshold was introduced for analysis and does not reflect an established business replenishment policy.
+
+Inventory value was calculated using product cost prices rather than retail selling prices.
+
+## Data Limitations and Analytical Assumptions
+
+- **Reporting period:** The sales dataset covers April to June 2025, with incomplete reporting months. Monthly totals should therefore be compared with caution.
+- **Inventory coverage:** Stock records are limited to France and Germany, whereas sales data covers six European markets.
+- **Low-stock threshold:** The threshold of 1–10 units was selected for analytical purposes. Actual replenishment decisions would require demand forecasts and supplier lead times.
+- **Customer retention:** Repeat purchasing was measured within the available reporting period rather than across the customer's entire purchasing history.
+- **Campaign attribution:** Individual transactions could not be directly attributed to specific promotional campaigns through the established data model.
+- **Discount analysis:** Differences between discounted and non-discounted orders indicate purchasing patterns but do not establish causation.
+- **Currency:** Monetary values are presented in euros for reporting purposes. The original dataset currency has not been independently verified.
+
+## Interactive Excel Workbook
+
+[Download the Retail Analysis Excel Workbook](Retail_Analysis.xlsx)
+
+The workbook contains:
+
+- Executive Summary with key findings and business recommendations
+- Three interactive dashboards
+- Supporting PivotTables and analytical worksheets
+- Power Query transformations
+- Power Pivot relational data model
+- DAX measures and calculated columns
+
+### How to Use the Workbook
+
+1. Download and open the workbook using Microsoft Excel for Windows with Power Pivot support.
+2. Navigate to the Executive Summary for an overview of the findings.
+3. Select the relevant dashboard.
+4. Use the slicers to explore performance across different customer segments, sales channels, countries and product categories.
+5. Clear the slicer selections to return to the overall results.
+
+The workbook is best viewed in desktop Excel to retain full Data Model and interactive dashboard functionality.
+
+
+
+
