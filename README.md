@@ -12,6 +12,12 @@ Seven relational datasets were cleaned and validated using Power Query, modelled
 
 The findings were used to develop commercial and operational recommendations, supported by an executive summary within the Excel workbook.
 
+## Dashboard Navigation
+
+- [Sales & Profitability](#dashboard-1-sales--profitability)
+- [Customer & Product Performance](#dashboard-2-customer--product-performance)
+- [Inventory Management](#dashboard-3-inventory-management)
+- [Interactive Excel Workbook](#interactive-excel-workbook)
 
 ## Project Deliverables
 
