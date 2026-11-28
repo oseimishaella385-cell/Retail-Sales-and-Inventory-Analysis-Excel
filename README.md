@@ -99,13 +99,6 @@ The seven CSV datasets were imported into Excel using Power Query and individual
 | Discount values | Reviewed discount values in relation to their recorded discount types. |
 | Sales channel consistency | Validated that sales channels matched between the Sales and Sales Items tables. |
 
-### Data Quality Observations
-
-- Inventory records were available for France and Germany only, whereas sales data covered six European markets.
-- The reporting period contained incomplete months, which was considered when interpreting monthly sales trends.
-- Campaign-level performance could not be directly attributed to individual transactions using the established relationships.
-
-These checks helped establish a reliable foundation for relational data modelling, DAX calculations and dashboard development.
 
 ### Power Query Data Profiling
 
@@ -158,6 +151,15 @@ DAX measures were developed in Power Pivot to calculate commercial KPIs and supp
 Total Revenue :=
 SUM('sales'[total_amount])
 ```
+**Product Revenue**
+
+```dax
+Product Revenue :=
+SUM('salesitems'[item_total])
+```
+
+A separate product-level revenue measure was created because product filters apply directly to the Sales Items table rather than the Sales table. This ensured accurate revenue calculations when analysing individual products and categories.
+
 
 **Total Cost**
 
@@ -487,12 +489,6 @@ Dresses represented the highest inventory value and achieved the highest sales v
 **Replenishment planning**
 
 Introduce product-specific replenishment thresholds based on historical demand, supplier lead times and stock availability rather than applying a fixed threshold of 10 units to every product.
-
-### Inventory Analysis Scope
-
-Inventory records were available for France and Germany only. The 1–10 unit low-stock threshold was introduced for analysis and does not reflect an established business replenishment policy.
-
-Inventory value was calculated using product cost prices rather than retail selling prices.
 
 ## Data Limitations and Analytical Assumptions
 
