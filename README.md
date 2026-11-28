@@ -2,21 +2,16 @@
 
 # Retail Sales and Inventory Analysis 
 
+[Download Interactive Excel Workbook](Retail_Analysis.xlsx)
+
 ## Project Overview
 
-This project analyses retail sales, profitability, customer purchasing behaviour and inventory performance across European markets between April and June 2025.
+This project examines retail sales, profitability, customer purchasing behaviour and inventory performance across six European markets between April and June 2025.
 
-Seven relational datasets were imported, cleaned and transformed using Power Query before being integrated into a relational data model in Power Pivot. DAX measures and calculated columns were developed to support commercial analysis across three interactive Excel dashboards.
+Seven relational datasets were cleaned and validated using Power Query, modelled in Power Pivot and analysed using DAX. Three interactive Excel dashboards were developed to identify sales and profitability drivers, customer purchasing patterns and potential inventory risks.
 
-The analysis focuses on understanding revenue and profitability drivers, identifying customer purchasing patterns and evaluating inventory distribution to support commercial and operational decision-making.
+The findings were used to develop commercial and operational recommendations, supported by an executive summary within the Excel workbook.
 
-## Project Objectives
-
-- Evaluate sales performance, revenue trends and profitability across different products and sales channels.
-- Identify differences in customer spending, purchasing frequency and geographical performance.
-- Examine the relationship between discount status and purchasing behaviour.
-- Assess inventory distribution, stock value and potential low-stock risks.
-- Translate analytical findings into practical business recommendations.
 
 ## Project Deliverables
 
@@ -504,8 +499,6 @@ Inventory value was calculated using product cost prices rather than retail sell
 - **Currency:** Monetary values are presented in euros for reporting purposes. The original dataset currency has not been independently verified.
 
 ## Interactive Excel Workbook
-
-[Download the Retail Analysis Excel Workbook](Retail_Analysis.xlsx)
 
 The workbook contains:
 
